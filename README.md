@@ -10,7 +10,7 @@ I am building expertise in binary exploitation and reverse engineering.
 
 **Stack:** C/C++ | x86 Assembly | Python | Bash
 
-**Active:** pwn.college
+**Active:** pwn.colleg4
 
 
 [Discord](https://discord.gg/Jm9gXbxf4V) | [Website](https://x86owl.github.io/owlyalp.com/)
